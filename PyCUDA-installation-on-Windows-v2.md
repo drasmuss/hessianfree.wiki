@@ -26,5 +26,5 @@ Assumes default installation locations, adjust as appropriate.
 4. Install PyCUDA
   1. download .whl file from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pycuda
   2. rename file to "...-cp27-none-win_amd64.whl" (i.e. replace the "cudaxxxx" part)
-  3. pip install ...filename...
+  3. `pip install <filename>`
 
