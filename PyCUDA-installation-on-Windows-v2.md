@@ -4,6 +4,7 @@ Assumes default installation locations, adjust as appropriate.
 
 1. Install python, numpy
 2. Install Visual Studio Express 2013 for Desktop (https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
+  1. run visual studio once to perform initial setup
 3. Install CUDA (http://docs.nvidia.com/cuda/cuda-getting-started-guide-for-microsoft-windows/#axzz3RTeEcNTV)
 4. Install PyCUDA
   1. download .whl file from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pycuda
