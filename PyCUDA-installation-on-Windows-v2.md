@@ -2,16 +2,16 @@ Steps to install PyCuda on Win7 64bit (works as of Nov. 2015)?
 
 Assumes default installation locations, adjust as appropriate.
 
-1. Install python, numpy
+1. Install `python`, `numpy`
 
 2. Install Visual Studio Express 2013 for Desktop (https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
   1. run visual studio once to perform initial setup
 
-5. Go to C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin      
-  1. Rename the "x86_amd64" folder to "amd64"
+5. Go to `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin`      
+  1. Rename the `x86_amd64` folder to `amd64`
 
 7. Go into the "amd64" folder
-  1. Rename "vcvarsx86_amd64.bat" to "vcvars64.bat"
+  1. Rename `vcvarsx86_amd64.bat` to `vcvars64.bat`
 
 7. Add the following to system path: `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\amd64;C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin;C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE;`
 
@@ -26,5 +26,5 @@ Assumes default installation locations, adjust as appropriate.
 4. Install PyCUDA
   1. download .whl file from http://www.lfd.uci.edu/~gohlke/pythonlibs/#pycuda
   2. rename file to "...-cp27-none-win_amd64.whl" (i.e. replace the "cudaxxxx" part)
-  3. pip install <filename>
+  3. pip install ...filename...
 
