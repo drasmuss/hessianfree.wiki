@@ -18,8 +18,8 @@ Assumes default installation locations, adjust as appropriate.
 3. Install CUDA (http://docs.nvidia.com/cuda/cuda-getting-started-guide-for-microsoft-windows/#axzz3RTeEcNTV)
   1. ignore warning about not finding visual studio(?)
 
-8. Go to C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.5\bin
-  1. open nvcc.profile
+8. Go to `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.5\bin`
+  1. open `nvcc.profile`
   2. change the line starting with INCLUDES to:   
 `INCLUDES        +=  "-I$(TOP)/include" "-I$(TOP)/include/cudart" "-IC:/Program Files (x86)/Microsoft Visual Studio 12.0/VC/include" $(_SPACE_)`
 
