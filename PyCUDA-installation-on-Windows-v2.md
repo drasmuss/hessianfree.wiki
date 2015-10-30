@@ -10,7 +10,7 @@ Assumes default installation locations, adjust as appropriate.
 5. Go to `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin`      
   1. Rename the `x86_amd64` folder to `amd64`
 
-7. Go into the "amd64" folder
+7. Go into the `amd64` folder
   1. Rename `vcvarsx86_amd64.bat` to `vcvars64.bat`
 
 7. Add the following to system path: `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\amd64;C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin;C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE;`
