@@ -16,7 +16,7 @@ Assumes default installation locations, adjust as appropriate.
 5. Add the following to system path: `C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\amd64;C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin;C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE;`
 
 6. Install CUDA (http://docs.nvidia.com/cuda/cuda-getting-started-guide-for-microsoft-windows/#axzz3RTeEcNTV)
-  1. ignore warning about not finding visual studio(?)
+  1. ignore warning about not finding visual studio
 
 7. Go to `C:\Program Files\NVIDIA GPU Computing Toolkit\CUDA\v7.5\bin`
   1. open `nvcc.profile`
