@@ -1,4 +1,4 @@
-Steps to install PyCuda on Win7 64bit (works as of Nov. 2015)?
+Steps to install PyCuda on Win7 64bit (works as of Nov. 2015)
 
 Assumes default installation locations, adjust as appropriate.
 
